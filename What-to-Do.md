@@ -1,9 +1,3 @@
-# Sample prep
-
-1. Transfer monolayer to flat substrate.
-
-2. Introduce sparse defects (ion beam, low-dose electron beam, or chemical substitution).
-
 # Imaging
 
 1. Use STEM (scanning transmission EM) at atomic resolution.
